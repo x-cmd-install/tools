@@ -28,23 +28,6 @@
   summary: MinGW-w64 tools (mingw-w64)
   licenses:
     - spdx:GPL-3.0-or-later AND LGPL-2.1-or-later
-- repo: nix_stable_26_05
-  srcname: androidenv.androidPkgs.all.packages.tools.v26_1_1
-  visiblename: tools
-  version: 26.1.1
-  origversion: null
-  status: newest
-  summary: Android SDK tools, packaged in Nixpkgs
-  maintainers:
-    - tristan.ross@midstall.com
-    - me+nixpkgs@numin.it
-    - masumrezarock100@gmail.com
-    - adrian.gierakowski@gmail.com
-    - hadilq.dev@gmail.com
-  licenses:
-    - Unfree
-  categories:
-    - androidenv
 - repo: nix_unstable
   srcname: androidenv.androidPkgs.all.packages.tools.v26_1_1
   visiblename: tools
