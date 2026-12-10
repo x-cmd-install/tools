@@ -50,7 +50,7 @@ x install tools
 
 ## 流行度
 
-- **Star**: 23,333 · **Fork**: 713 · **开放 issue**: 1,439 · **贡献者**: 224
+- **Star**: 23,331 · **Fork**: 712 · **开放 issue**: 1,439 · **贡献者**: 223
 
 ## 累计统计
 
@@ -60,12 +60,12 @@ x install tools
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-20 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -78,6 +78,14 @@ x install tools
 | [rome_lsp-win32-arm64.vsix](https://github.com/rome/tools/releases/download/lsp/v0.28.0/rome_lsp-win32-arm64.vsix) | 5.4 MiB | `native/win/arm64` |
 | [rome_lsp-win32-x64.vsix](https://github.com/rome/tools/releases/download/lsp/v0.28.0/rome_lsp-win32-x64.vsix) | 5.7 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/tools) 上共有 **6** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `26.1.1` | ✅ latest |
+
 ## 改进这些数据
 
 tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tools` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +95,4 @@ tools 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T09:58:34Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T13:15:18Z._
