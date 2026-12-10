@@ -3,7 +3,7 @@
   binname: mingw-w64-clang-x86_64-tools
   visiblename: mingw-w64-clang-x86_64-tools
   version: 14.0.0.r777.g38da246f8
-  origversion: 14.0.0.r777.g38da246f8-1
+  origversion: 14.0.0.r777.g38da246f8-2
   status: outdated
   summary: MinGW-w64 tools (mingw-w64)
   licenses:
@@ -13,7 +13,7 @@
   binname: mingw-w64-clang-aarch64-tools
   visiblename: mingw-w64-clang-aarch64-tools
   version: 14.0.0.r777.g38da246f8
-  origversion: 14.0.0.r777.g38da246f8-1
+  origversion: 14.0.0.r777.g38da246f8-2
   status: outdated
   summary: MinGW-w64 tools (mingw-w64)
   licenses:
@@ -23,7 +23,7 @@
   binname: mingw-w64-ucrt-x86_64-tools
   visiblename: mingw-w64-ucrt-x86_64-tools
   version: 14.0.0.r777.g38da246f8
-  origversion: 14.0.0.r777.g38da246f8-1
+  origversion: 14.0.0.r777.g38da246f8-2
   status: outdated
   summary: MinGW-w64 tools (mingw-w64)
   licenses:
